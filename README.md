@@ -20,11 +20,6 @@ python3 mbx_to_olx_converter/mbz_to_olx.py \
   -o mbx_to_olx_converter/test.olx.tar.gz
 ```
 
-The solver stages the export in a temporary directory and mirrors how
-`cms/djangoapps/contentstore/tasks.create_export_tarball` creates the course folder
-before calling `tarfile.open(..., mode='w:gz')` to produce the OLX archive. The tarball
-will contain a single top-level folder named like `org_course_run`.
-
 ### Installation
 
 ```bash
