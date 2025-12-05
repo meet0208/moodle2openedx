@@ -34,7 +34,7 @@ pip install -e .
 ### Streamlit launcher
 
 ```bash
-streamlit run mbx_to_olx_converter/streamlit_app.py
+streamlit run streamlit_app.py
 ```
 
 ### Moodle backup notes
